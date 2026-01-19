@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Beauticare</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Beauticare</h1>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html" class="active">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Offcanvas Sidebar -->
+    <div class="offcanvas-overlay" id="offcanvasOverlay"></div>
+    <aside class="offcanvas-sidebar" id="offcanvasSidebar">
+        <div class="offcanvas-header">
+            <h2 class="offcanvas-logo">Beauticare</h2>
+            <button class="offcanvas-close" id="closeOffcanvas">&times;</button>
+        </div>
+        <nav class="offcanvas-nav">
+            <ul>
+                <li><a href="index.html" class="offcanvas-link">Home</a></li>
+                <li><a href="about.html" class="offcanvas-link active">About</a></li>
+                <li><a href="products.html" class="offcanvas-link">Products</a></li>
+                <li><a href="contact.html" class="offcanvas-link">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="offcanvas-footer">
+            <div class="offcanvas-social">
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="Twitter">🐦</a>
+                <a href="#" aria-label="Pinterest">📌</a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>About Beauticare</h1>
+            <p>Your journey to natural beauty starts here</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-content">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Our Story</h2>
+                    <p>Beauticare was founded with a simple mission: to help everyone discover and enhance their natural beauty through premium skincare products made with natural, carefully selected ingredients.</p>
+                    <p>We believe that beauty comes from within, and our products are designed to nourish your skin while letting your natural radiance shine through. Every product is crafted with love and attention to detail.</p>
+                    <p>Since our inception, we've been committed to providing high-quality, cruelty-free, and environmentally conscious beauty solutions that make you feel confident and beautiful.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600&h=600&fit=crop" alt="Beauticare Beauty Care">
+                </div>
+            </div>
+
+            <div class="values-section">
+                <h2>Our Values</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">🌿</div>
+                        <h3>Natural Ingredients</h3>
+                        <p>We use only the finest natural ingredients sourced from trusted suppliers around the world.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">💚</div>
+                        <h3>Cruelty-Free</h3>
+                        <p>All our products are cruelty-free and never tested on animals. We care about all living beings.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">✨</div>
+                        <h3>Quality First</h3>
+                        <p>We never compromise on quality. Every product undergoes rigorous testing to ensure excellence.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">🌍</div>
+                        <h3>Eco-Friendly</h3>
+                        <p>We're committed to sustainable practices and environmentally friendly packaging.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Beauticare</h3>
+                    <p>Your trusted partner in natural beauty and skincare. Glow with confidence.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Pinterest">📌</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Beauticare. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Offcanvas Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const offcanvasSidebar = document.getElementById('offcanvasSidebar');
+        const offcanvasOverlay = document.getElementById('offcanvasOverlay');
+        const closeOffcanvas = document.getElementById('closeOffcanvas');
+
+        function openOffcanvas() {
+            offcanvasSidebar.classList.add('active');
+            offcanvasOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            menuToggle.classList.add('active');
+        }
+
+        function closeOffcanvasMenu() {
+            offcanvasSidebar.classList.remove('active');
+            offcanvasOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+            menuToggle.classList.remove('active');
+        }
+
+        menuToggle.addEventListener('click', openOffcanvas);
+        closeOffcanvas.addEventListener('click', closeOffcanvasMenu);
+        offcanvasOverlay.addEventListener('click', closeOffcanvasMenu);
+
+        // Close offcanvas when clicking on a link
+        const offcanvasLinks = document.querySelectorAll('.offcanvas-link');
+        offcanvasLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                setTimeout(closeOffcanvasMenu, 300);
+            });
+        });
+    </script>
+</body>
+</html>

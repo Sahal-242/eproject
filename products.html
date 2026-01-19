@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Beauticare</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Beauticare</h1>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html" class="active">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Offcanvas Sidebar -->
+    <div class="offcanvas-overlay" id="offcanvasOverlay"></div>
+    <aside class="offcanvas-sidebar" id="offcanvasSidebar">
+        <div class="offcanvas-header">
+            <h2 class="offcanvas-logo">Beauticare</h2>
+            <button class="offcanvas-close" id="closeOffcanvas">&times;</button>
+        </div>
+        <nav class="offcanvas-nav">
+            <ul>
+                <li><a href="index.html" class="offcanvas-link">Home</a></li>
+                <li><a href="about.html" class="offcanvas-link">About</a></li>
+                <li><a href="products.html" class="offcanvas-link active">Products</a></li>
+                <li><a href="contact.html" class="offcanvas-link">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="offcanvas-footer">
+            <div class="offcanvas-social">
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="Twitter">🐦</a>
+                <a href="#" aria-label="Pinterest">📌</a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Premium skincare and beauty essentials</p>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-page-section">
+        <div class="container">
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&h=400&fit=crop&auto=format" alt="Hydrating Face Cream" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f8d7da/e91e63?text=Face+Cream'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Hydrating Face Cream</h3>
+                        <p class="product-description">Deeply moisturizing cream with hyaluronic acid for all-day hydration.</p>
+                        <p class="product-price">$49.99</p>
+                        <a href="#" class="btn btn-small">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=400&fit=crop&auto=format" alt="Vitamin C Serum" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f5c6cb/e91e63?text=Vitamin+C+Serum'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Vitamin C Serum</h3>
+                        <p class="product-description">Brightening serum with vitamin C to reduce dark spots and even skin tone.</p>
+                        <p class="product-price">$39.99</p>
+                        <a href="#" class="btn btn-small">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1571875257727-256c39da42af?w=400&h=400&fit=crop&auto=format" alt="Rose Water Toner" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f8d7da/e91e63?text=Rose+Water+Toner'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Rose Water Toner</h3>
+                        <p class="product-description">Soothing toner with rose water to refresh and balance your skin.</p>
+                        <p class="product-price">$29.99</p>
+                        <a href="#" class="btn btn-small">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?w=400&h=400&fit=crop&auto=format" alt="Anti-Aging Eye Cream" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f8d7da/e91e63?text=Eye+Cream'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Anti-Aging Eye Cream</h3>
+                        <p class="product-description">Targeted treatment to reduce fine lines and dark circles around the eyes.</p>
+                        <p class="product-price">$54.99</p>
+                        <a href="#" class="btn btn-small">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=400&h=400&fit=crop&auto=format" alt="Gentle Cleansing Foam" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f5c6cb/e91e63?text=Cleansing+Foam'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gentle Cleansing Foam</h3>
+                        <p class="product-description">Mild cleanser that removes impurities without stripping natural oils.</p>
+                        <p class="product-price">$24.99</p>
+                        <a href="#" class="btn btn-small">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556228578-6192d8b0c0b3?w=400&h=400&fit=crop&auto=format" alt="SPF 50 Sunscreen" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f5c6cb/e91e63?text=SPF+50+Sunscreen'">
+                    </div>
+                    <div class="product-info">
+                        <h3>SPF 50 Sunscreen</h3>
+                        <p class="product-description">Broad-spectrum protection with lightweight, non-greasy formula.</p>
+                        <p class="product-price">$34.99</p>
+                        <a href="#" class="btn btn-small">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?w=400&h=400&fit=crop&auto=format" alt="Night Repair Serum" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f8d7da/e91e63?text=Night+Serum'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Night Repair Serum</h3>
+                        <p class="product-description">Intensive overnight treatment to repair and rejuvenate your skin.</p>
+                        <p class="product-price">$59.99</p>
+                        <a href="#" class="btn btn-small">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1571875257727-256c39da42af?w=400&h=400&fit=crop&auto=format" alt="Face Mask Set" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f5c6cb/e91e63?text=Face+Mask+Set'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Face Mask Set</h3>
+                        <p class="product-description">Set of 5 hydrating and brightening face masks for weekly pampering.</p>
+                        <p class="product-price">$44.99</p>
+                        <a href="#" class="btn btn-small">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=400&fit=crop&auto=format" alt="Retinol Night Cream" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f8d7da/e91e63?text=Retinol+Cream'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Retinol Night Cream</h3>
+                        <p class="product-description">Advanced anti-aging cream with retinol to reduce wrinkles and fine lines.</p>
+                        <p class="product-price">$64.99</p>
+                        <a href="#" class="btn btn-small">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=400&fit=crop&auto=format" alt="Gentle Exfoliating Scrub" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f5c6cb/e91e63?text=Exfoliating+Scrub'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gentle Exfoliating Scrub</h3>
+                        <p class="product-description">Natural exfoliator to remove dead skin cells and reveal glowing skin.</p>
+                        <p class="product-price">$27.99</p>
+                        <a href="#" class="btn btn-small">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card product-hidden">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&h=400&fit=crop&auto=format" alt="Hyaluronic Acid Serum" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f5c6cb/e91e63?text=Hyaluronic+Serum'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Hyaluronic Acid Serum</h3>
+                        <p class="product-description">Intensive hydrating serum that plumps and smooths your skin.</p>
+                        <p class="product-price">$42.99</p>
+                        <a href="#" class="btn btn-small">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card product-hidden">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=400&h=400&fit=crop&auto=format" alt="Green Tea Cleansing Balm" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f8d7da/e91e63?text=Cleansing+Balm'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Green Tea Cleansing Balm</h3>
+                        <p class="product-description">Rich cleansing balm that melts away makeup while nourishing the skin.</p>
+                        <p class="product-price">$38.99</p>
+                        <a href="#" class="btn btn-small">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="see-more-container">
+                <button id="seeMoreBtn" class="btn btn-primary">See More Products</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Beauticare</h3>
+                    <p>Your trusted partner in natural beauty and skincare. Glow with confidence.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Pinterest">📌</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Beauticare. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Offcanvas Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const offcanvasSidebar = document.getElementById('offcanvasSidebar');
+        const offcanvasOverlay = document.getElementById('offcanvasOverlay');
+        const closeOffcanvas = document.getElementById('closeOffcanvas');
+
+        function openOffcanvas() {
+            offcanvasSidebar.classList.add('active');
+            offcanvasOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            menuToggle.classList.add('active');
+        }
+
+        function closeOffcanvasMenu() {
+            offcanvasSidebar.classList.remove('active');
+            offcanvasOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+            menuToggle.classList.remove('active');
+        }
+
+        menuToggle.addEventListener('click', openOffcanvas);
+        closeOffcanvas.addEventListener('click', closeOffcanvasMenu);
+        offcanvasOverlay.addEventListener('click', closeOffcanvasMenu);
+
+        // Close offcanvas when clicking on a link
+        const offcanvasLinks = document.querySelectorAll('.offcanvas-link');
+        offcanvasLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                setTimeout(closeOffcanvasMenu, 300);
+            });
+        });
+
+        // See More Products functionality
+        const seeMoreBtn = document.getElementById('seeMoreBtn');
+        const hiddenProducts = document.querySelectorAll('.product-hidden');
+
+        seeMoreBtn.addEventListener('click', () => {
+            hiddenProducts.forEach(product => {
+                product.classList.remove('product-hidden');
+                product.classList.add('product-show');
+            });
+            
+            // Hide the button after showing all products
+            seeMoreBtn.style.display = 'none';
+        });
+
+        // Image Error Handling - Ensure all images load properly
+        const productImages = document.querySelectorAll('.product-image img');
+        productImages.forEach(img => {
+            img.addEventListener('error', function() {
+                // If image fails to load, use a placeholder
+                if (!this.src.includes('placeholder')) {
+                    this.src = `https://via.placeholder.com/400x400/f8d7da/e91e63?text=${encodeURIComponent(this.alt || 'Product')}`;
+                }
+            });
+            
+            // Add loading state
+            img.addEventListener('load', function() {
+                this.style.opacity = '1';
+            });
+        });
+    </script>
+</body>
+</html>

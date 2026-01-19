@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauticare - Glow Your Natural Beauty</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Beauticare</h1>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Offcanvas Sidebar -->
+    <div class="offcanvas-overlay" id="offcanvasOverlay"></div>
+    <aside class="offcanvas-sidebar" id="offcanvasSidebar">
+        <div class="offcanvas-header">
+            <h2 class="offcanvas-logo">Beauticare</h2>
+            <button class="offcanvas-close" id="closeOffcanvas">&times;</button>
+        </div>
+        <nav class="offcanvas-nav">
+            <ul>
+                <li><a href="index.html" class="offcanvas-link active">Home</a></li>
+                <li><a href="about.html" class="offcanvas-link">About</a></li>
+                <li><a href="products.html" class="offcanvas-link">Products</a></li>
+                <li><a href="contact.html" class="offcanvas-link">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="offcanvas-footer">
+            <div class="offcanvas-social">
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="Twitter">🐦</a>
+                <a href="#" aria-label="Pinterest">📌</a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Glow Your Natural Beauty</h1>
+                <p class="hero-description">Discover our premium skincare and beauty products crafted with natural ingredients to enhance your natural radiance.</p>
+                <div class="hero-buttons">
+                    <a href="products.html" class="btn btn-primary">Shop Now</a>
+                    <a href="contact.html" class="btn btn-secondary">Book Appointment</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Slider -->
+    <section class="slider-section">
+        <div class="container">
+            <div class="slider">
+                <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1556228720-195a672e8a03?w=1200&h=600&fit=crop');">
+                    <div class="slide-content">
+                        <h2>Premium Skincare Collection</h2>
+                        <p>Nourish your skin with our carefully selected ingredients</p>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1571875257727-256c39da42af?w=1200&h=600&fit=crop');">
+                    <div class="slide-content">
+                        <h2>Natural Beauty Solutions</h2>
+                        <p>Embrace your natural glow with our organic products</p>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=1200&h=600&fit=crop');">
+                    <div class="slide-content">
+                        <h2>Expert Beauty Care</h2>
+                        <p>Professional treatments for radiant, healthy skin</p>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn prev" onclick="changeSlide(-1)">❮</button>
+                <button class="slider-btn next" onclick="changeSlide(1)">❯</button>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <p class="section-subtitle">Explore our curated collection of beauty and skincare essentials</p>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1571875257727-256c39da42af?w=400&h=400&fit=crop&auto=format" alt="Premium Skincare Set" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f8d7da/e91e63?text=Skincare+Set'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Skincare Set</h3>
+                        <p class="product-price">$89.99</p>
+                        <a href="products.html" class="btn btn-outline">View Details</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1571875257727-256c39da42af?w=400&h=400&fit=crop&auto=format" alt="Hydrating Face Mask" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f5c6cb/e91e63?text=Face+Mask'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Hydrating Face Mask</h3>
+                        <p class="product-price">$24.99</p>
+                        <a href="products.html" class="btn btn-outline">View Details</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=400&fit=crop&auto=format" alt="Vitamin C Serum" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f8d7da/e91e63?text=Vitamin+C+Serum'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Vitamin C Serum</h3>
+                        <p class="product-price">$34.99</p>
+                        <a href="products.html" class="btn btn-outline">View Details</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&h=400&fit=crop&auto=format" alt="Daily Moisturizer" loading="lazy" onerror="this.src='https://via.placeholder.com/400x400/f5c6cb/e91e63?text=Moisturizer'">
+                    </div>
+                    <div class="product-info">
+                        <h3>Daily Moisturizer</h3>
+                        <p class="product-price">$29.99</p>
+                        <a href="products.html" class="btn btn-outline">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Clients Section -->
+    <section class="clients-section">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Beauticare products have transformed my skincare routine. My skin has never looked better!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Sarah Johnson</h4>
+                        <p>Regular Customer</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The natural ingredients and quality of products are outstanding. Highly recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Emily Davis</h4>
+                        <p>Beauty Enthusiast</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Professional service and amazing results. Beauticare is my go-to for all beauty needs."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Jessica Martinez</h4>
+                        <p>Loyal Client</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact + Location Section -->
+    <section class="contact-location-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-location-grid">
+                <div class="contact-form-container">
+                    <h3>Send us a Message</h3>
+                    <form class="contact-form" action="#" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="map-container">
+                    <h3>Find Us</h3>
+                    <div class="map-wrapper">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.184132376998!2d-73.98811768459398!3d40.75889597932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus" 
+                                width="100%" 
+                                height="100%" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Beauticare</h3>
+                    <p>Your trusted partner in beauty and skincare. We believe in enhancing your natural beauty with premium products and expert care.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Pinterest">📌</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Beauticare. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Slider functionality
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.dot');
+
+        function showSlide(index) {
+            if (index >= slides.length) currentSlideIndex = 0;
+            if (index < 0) currentSlideIndex = slides.length - 1;
+            
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            slides[currentSlideIndex].classList.add('active');
+            dots[currentSlideIndex].classList.add('active');
+        }
+
+        function changeSlide(direction) {
+            currentSlideIndex += direction;
+            showSlide(currentSlideIndex);
+        }
+
+        function currentSlide(index) {
+            currentSlideIndex = index - 1;
+            showSlide(currentSlideIndex);
+        }
+
+        // Auto-slide every 5 seconds
+        setInterval(() => {
+            currentSlideIndex++;
+            showSlide(currentSlideIndex);
+        }, 5000);
+
+        // Offcanvas Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const offcanvasSidebar = document.getElementById('offcanvasSidebar');
+        const offcanvasOverlay = document.getElementById('offcanvasOverlay');
+        const closeOffcanvas = document.getElementById('closeOffcanvas');
+
+        function openOffcanvas() {
+            offcanvasSidebar.classList.add('active');
+            offcanvasOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            menuToggle.classList.add('active');
+        }
+
+        function closeOffcanvasMenu() {
+            offcanvasSidebar.classList.remove('active');
+            offcanvasOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+            menuToggle.classList.remove('active');
+        }
+
+        menuToggle.addEventListener('click', openOffcanvas);
+        closeOffcanvas.addEventListener('click', closeOffcanvasMenu);
+        offcanvasOverlay.addEventListener('click', closeOffcanvasMenu);
+
+        // Close offcanvas when clicking on a link
+        const offcanvasLinks = document.querySelectorAll('.offcanvas-link');
+        offcanvasLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                setTimeout(closeOffcanvasMenu, 300);
+            });
+        });
+    </script>
+</body>
+</html>
